@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grade 6 - Computer Project</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family: 'Comic Sans MS', cursive;
+            background: linear-gradient(to right, #9333ea, #c084fc);
+            animation: fadeIn 2s ease-in;
+        }
+
+        .container {
+            background-color: #f5d0fe;
+            margin: 40px;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0px 10px 20px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            font-size: 45px;
+            color: #4c1d95;
+            animation: bounce 2s infinite;
+        }
+
+        h2 {
+            font-size: 28px;
+            color: #7e22ce;
+        }
+
+        .section-title {
+            font-size: 30px;
+            color: #1e3a8a;
+            margin-top: 20px;
+            text-decoration: underline;
+        }
+
+        p {
+            font-size: 20px;
+            color: #3f3f46;
+        }
+
+        .highlight {
+            color: #be185d;
+            font-weight: bold;
+        }
+
+        .hobby {
+            color: #065f46;
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        .interest {
+            color: #9d174d;
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        img {
+            width: 120px;
+            margin: 10px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.2);
+        }
+
+        @keyframes bounce {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🌟 Grade 6 - Computer Project 🌟</h1>
+        <h2>💻 Athena Dhevond D. Gelanga - HTML PAGE 💻</h2>
+
+        <div class="section-title">📚 STUDENT INFORMATION 📚</div>
+
+        <p>
+            My name is <span class="highlight">Athena Dhevond D. Gelanga</span> 
+            and I am turning <span class="highlight">12 years old</span> 
+            this coming <span class="highlight">October 11</span>. 🎉
+        </p>
+
+        <p>
+            <span class="hobby">🎸 Hobbies:</span> Playing Guitar and Singing 🎤
+        </p>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/727/727218.png">
+        <img src="https://cdn-icons-png.flaticon.com/512/727/727240.png">
+
+        <p>
+            <span class="interest">🎨 Interest:</span> Creative Arts Drawing especially fashion clothes, 
+            also baking cookies or brownies 🍪 and learning to cook simple meals 👩‍🍳.
+        </p>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png">
+        <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png">
+
+    </div>
+
+</body>
+</html>
